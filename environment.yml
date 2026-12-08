@@ -1,0 +1,24 @@
+# Reconstructed from the notebooks' imports and READMEs. Versions are not pinned
+# except Python. For an exact record, run on the original machine:
+#   conda env export -n o3d --no-builds > environment.lock.yml
+name: o3d
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - scikit-image
+  - tifffile
+  - pillow
+  - opencv
+  - openpyxl
+  - natsort
+  - jupyterlab
+  - pip
+  - pip:
+      - open3d
+# Optional, Fig. S3E cell 1 only (best in a separate env):
+#   pip install cellpose

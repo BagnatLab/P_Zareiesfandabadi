@@ -1,0 +1,28 @@
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Data and generated outputs live on Zenodo, not in git
+*.csv
+*.xlsx
+*.xls
+*.tif
+*.tiff
+*.ply
+*.npy
+*.npz
+*.pkl
+*.h5
+*.png
+*.pdf
+*.svg
+plots/
+Fig4/
+boundaries/
+outputs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
